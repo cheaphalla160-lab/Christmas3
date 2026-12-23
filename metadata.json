@@ -1,0 +1,6 @@
+{
+  "name": "Christmas Word Catch",
+  "description": "An interactive Christmas English vocabulary catching game where students collect 18 festive items (3 of each) onto their plate with cheerful background music, spoken pronunciation, and a classroom leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
